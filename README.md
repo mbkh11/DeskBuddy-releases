@@ -2,7 +2,7 @@
 
 Firmware updates for the Social Battery DeskBuddy desk companion, built for the Waveshare ESP32-S3-Touch-AMOLED-1.75 only.
 
-**Latest version: 0.2.11**
+**Latest version: 0.2.21**
 
 ## How to update
 
@@ -17,6 +17,6 @@ Your DeskBuddy checks here by itself once a day. To update now:
 | File | Purpose |
 | --- | --- |
 | version.json | Tells each DeskBuddy which version is the latest |
-| DeskBuddy-0.2.11.bin | The update it downloads |
+| DeskBuddy-0.2.21.bin | The update it downloads |
 
 The .bin is an over-the-air update. On its own it will not set up a blank board.
